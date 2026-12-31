@@ -15,7 +15,7 @@ permissions:
 
 jobs:
   lint:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, hetzner-rtn]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
